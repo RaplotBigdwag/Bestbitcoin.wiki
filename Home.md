@@ -1,4 +1,4 @@
-root@kali:/home/iicybersecurity# git clone https://github.com/htr-tech/zphisher
+# root@kali:/home/iicybersecurity# git clone https://github.com/htr-tech/zphisher
  Cloning into 'zphisher'...
  remote: Enumerating objects: 39, done.
  remote: Counting objects: 100% (39/39), done.
